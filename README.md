@@ -75,6 +75,7 @@
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0176-second-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0197-rising-temperature) |
 ## Bit Manipulation
