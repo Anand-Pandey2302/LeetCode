@@ -12,6 +12,7 @@
 | [0134-gas-station](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0137-single-number-ii) |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0162-find-peak-element](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0162-find-peak-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0068-text-justification](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0068-text-justification) |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -36,6 +38,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0133-clone-graph](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0133-clone-graph) |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [2295-replace-elements-in-an-array](https://github.com/Anand-Pandey2302/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -125,6 +128,7 @@
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -149,4 +153,16 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Backtracking
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
+## Trie
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
+## Memoization
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
