@@ -118,6 +118,7 @@
 | ------- |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0263-ugly-number](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3360-stone-removal-game) |
@@ -168,4 +169,8 @@
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
