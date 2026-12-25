@@ -63,12 +63,14 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -90,6 +92,7 @@
 | [0136-single-number](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0672-bulb-switcher-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -121,6 +124,7 @@
 | [0263-ugly-number](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3360-stone-removal-game) |
 ## Binary Search
