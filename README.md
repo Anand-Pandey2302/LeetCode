@@ -14,6 +14,7 @@
 | [0137-single-number-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0137-single-number-ii) |
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0162-find-peak-element](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0162-find-peak-element) |
+| [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -43,6 +44,7 @@
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/Anand-Pandey2302/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Divide and Conquer
@@ -145,6 +147,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Greedy
 |  |
@@ -178,4 +181,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
