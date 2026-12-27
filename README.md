@@ -28,6 +28,7 @@
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0208-implement-trie-prefix-tree](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Simulation
@@ -44,6 +45,7 @@
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0208-implement-trie-prefix-tree](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0229-majority-element-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0229-majority-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/Anand-Pandey2302/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anand-Pandey2302/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -156,6 +158,7 @@
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anand-Pandey2302/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -173,6 +176,7 @@
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0140-word-break-ii) |
+| [0208-implement-trie-prefix-tree](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 ## Memoization
 |  |
 | ------- |
