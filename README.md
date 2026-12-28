@@ -96,6 +96,7 @@
 | [0136-single-number](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0672-bulb-switcher-ii](https://github.com/Anand-Pandey2302/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
